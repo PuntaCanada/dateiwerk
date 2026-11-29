@@ -1,0 +1,18 @@
+{
+  "slug": "dateiwerk",
+  "name": "DateiWerk",
+  "headline": "Dateien bearbeiten.\nDirekt im Browser.",
+  "subtitle": "Praktische kostenlose Dateiwerkzeuge",
+  "bg": "#13513f",
+  "accent": "#a8e6cd",
+  "mark": "DW",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "de/index.html",
+    "en/index.html",
+    "es/index.html",
+    "fr/index.html"
+  ]
+}
